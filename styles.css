@@ -43,4 +43,6 @@ h2 {
     .feature {
     background-color: #12294a;
 }
+}.feature {
+    padding: 15px;
 }
