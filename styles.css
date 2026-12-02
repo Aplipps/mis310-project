@@ -37,10 +37,11 @@ h2 {
 }
 h2 {
     border: 1px solid #488bc6;
-}
 h2 {
     margin-bottom: 15px;
-    .feature {
+}
+
+.feature {
     background-color: #12294a;
 }
 }.feature {
