@@ -41,7 +41,7 @@ img {
     max-width: 500px;
     border: 2px solid #f58934;
 }
-/* Introduction styling */
 .intro {
     border-bottom: 2px solid #f58934;
+    padding-bottom: 15px;
 }
