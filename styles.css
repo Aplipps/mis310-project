@@ -7,3 +7,6 @@ h1 {
     color: #f58934;
     font-size: 40px;
 }
+p {
+    line-height: 1.5;
+}
