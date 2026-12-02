@@ -49,5 +49,6 @@ img {
 }
 .footer {
     border-top: 1px solid #488bc6;
-    margin-top: 80px;
+    margin-top: 35px;
+    padding-top: 12px;
 }
