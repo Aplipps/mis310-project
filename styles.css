@@ -22,7 +22,7 @@ img {
     border: 2px solid #f58934;
     border-radius: 4px;
     margin-bottom: 10px;
-}h2 {
+h2 {
     color: #488bc6;
     font-size: 26px;
     margin-top: 30px;
@@ -30,6 +30,8 @@ img {
     padding: 10px;
     border: 1px solid #488bc6;
     margin-bottom: 15px;
+}
+
 .feature {
     background-color: #7a4e4e;
     padding: 15px;
