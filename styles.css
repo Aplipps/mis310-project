@@ -46,3 +46,6 @@ h2 {
 }.feature {
     padding: 15px;
 }
+.feature {
+    border: 2px solid #488bc6;
+}
