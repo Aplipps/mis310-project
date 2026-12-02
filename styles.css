@@ -36,3 +36,6 @@ img {
     max-width: 650px;
     margin: 15px 0;
 }
+.feature img {
+    width: 100%;
+}
