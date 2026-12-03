@@ -5,6 +5,12 @@ body {
     margin: 20px;
     padding: 20px;
 }
+
+.page {
+    background-color: #7a4e4e;
+    border: 2px solid #f58934;
+    padding: 36px 48px;
+}
 h1 {
     color: #f58934;
     font-size: 40px;
