@@ -10,6 +10,7 @@ body {
     background-color: #7a4e4e;
     border: 2px solid #f58934;
     padding: 36px 48px;
+    display: flex;
 }
 h1 {
     color: #f58934;
