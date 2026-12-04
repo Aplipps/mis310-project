@@ -95,6 +95,9 @@ h2 {
 .stripe {
     height: 8px;
     margin-top: 14px;
+.now .stripe {
+    background-color: #f58934;
+}
 }
 .meta {
     display: flex;
