@@ -180,4 +180,8 @@ h2 {
     .page {
         padding: 24px 18px;
     }
+
+    .features {
+        flex-direction: column;
+    }
 }
