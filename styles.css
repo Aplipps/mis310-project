@@ -171,3 +171,13 @@ h2 {
         font-size: 80px;
     }
 }
+
+@media (max-width: 640px) {
+    body {
+        padding: 12px;
+    }
+
+    .page {
+        padding: 24px 18px;
+    }
+}
