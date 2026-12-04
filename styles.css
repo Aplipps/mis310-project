@@ -211,3 +211,7 @@ background-color: #488bc6;
 		font-size: 20px;
 	}
 }
+.contents a {
+    color: #f4f1ea;
+    text-decoration: none;
+}
