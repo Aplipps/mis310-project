@@ -44,7 +44,9 @@ h2 {
 }
 
 .feature {
-    flex: 1;
+flex: 1;
+width: 50%;
+}
 }
 .feature img {
     width: 100%;
@@ -69,8 +71,7 @@ h2 {
     flex: 1;
     width: 100%;
 }
-.feature {
-    width: 50%;
+
 }
 .photo {
     height: 620px;
