@@ -53,3 +53,6 @@ h2 {
     margin-top: 35px;
     padding-top: 12px;
 }
+.features {
+    display: flex;
+}
