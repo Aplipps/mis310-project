@@ -81,3 +81,8 @@ h2 {
     background-color: #b8622c;
     background-image: url("images/Pool.jpg");
 }
+.future .photo {
+    background-color: #2e2a71;
+    background-image: url("images/Book.png");
+    justify-content: flex-start;
+}
