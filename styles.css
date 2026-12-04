@@ -87,6 +87,7 @@ h2 {
     background-color: #2e2a71;
     background-image: url("images/Book.png");
     justify-content: flex-start;
+}
 .stripe {
 height: 8px;
 margin-top: 14px;
