@@ -98,6 +98,11 @@ h2 {
     flex-wrap: wrap;
     gap: 6px 20px;
 }
+
+.meta a {
+    text-decoration: none;
+}
+}
 .contents {
     display: flex;
     flex-direction: column;
