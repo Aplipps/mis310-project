@@ -44,11 +44,6 @@ h2 {
 }
 
 .feature {
-    background-color: #7a4e4e;
-    padding: 15px;
-    border: 2px solid #488bc6;
-    max-width: 650px;
-    margin: 15px 0;
     flex: 1;
 }
 .feature img {
