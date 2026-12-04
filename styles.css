@@ -102,4 +102,9 @@ h2 {
 .contents a {
     display: flex;
     justify-content: space-between;
+    color: #f4f1ea;
+    text-decoration: none;
+    padding: 12px 0;
+    border-bottom: 1px solid #a98b83;
+}
 }
