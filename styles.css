@@ -110,6 +110,7 @@ h2 {
     border-top: 1px solid #b89a9a;
     font-size: 14px;
     letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 .num {
