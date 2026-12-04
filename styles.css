@@ -102,6 +102,12 @@ h2 {
 .meta a {
     text-decoration: none;
 }
+.feature h3 {
+    color: #f58934;
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 16px 0 4px 0;
 }
 .contents {
     display: flex;
