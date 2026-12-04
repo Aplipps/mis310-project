@@ -166,4 +166,8 @@ h2 {
     .photo {
         height: 480px;
     }
+
+    h2 {
+        font-size: 80px;
+    }
 }
