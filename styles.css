@@ -184,4 +184,8 @@ h2 {
     .features {
         flex-direction: column;
     }
+
+    .photo {
+        height: 400px;
+    }
 }
