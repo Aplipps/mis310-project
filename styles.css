@@ -131,20 +131,21 @@ background-color: #488bc6;
     margin: 0;
 }
 .contents {
-    display: flex;
-    flex-direction: column;
+	display: flex;
+	flex-direction: column;
 }
 
 .contents a {
-    display: flex;
-    justify-content: space-between;
-    color: #f4f1ea;
-    text-decoration: none;
-    padding: 12px 0;
-    border-top: 1px solid #b89a9a;
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: #f4f1ea;
+	text-decoration: none;
+	padding: 12px 0;
+	border-top: 1px solid #b89a9a;
+	font-size: 14px;
+	letter-spacing: 2px;
+	text-transform: uppercase;
 }
 
 .num {
