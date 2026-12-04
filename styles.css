@@ -77,3 +77,7 @@ h2 {
     background-size: cover;
     background-position: center;
 }
+.now .photo {
+    background-color: #b8622c;
+    background-image: url("images/Pool.jpg");
+}
