@@ -66,3 +66,7 @@ h2 {
 .feature {
     width: 50%;
 }
+.photo {
+    height: 620px;
+    padding: 18px 24px;
+}
