@@ -149,3 +149,8 @@ h2 {
     letter-spacing: 1px;
     color: #000000;
 }
+@media (max-width: 1000px) {
+    .page {
+        flex-direction: column;
+    }
+}
