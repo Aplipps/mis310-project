@@ -56,9 +56,11 @@ h2 {
     border: 2px solid #f58934;
 }
 .intro {
+    font-family: "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 18px;
     border-bottom: 2px solid #f58934;
-    padding-bottom: 15px;
-    margin-bottom: 25px;
+    padding-bottom: 20px;
+    margin: 0 0 30px 0;
 }
 .footer {
     border-top: 1px solid #488bc6;
