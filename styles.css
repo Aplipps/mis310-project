@@ -178,7 +178,7 @@ background-color: #488bc6;
 		font-size: 80px;
 	}
 }
-
+/* Adjustments for smaller screens */
 @media (max-width: 640px) {
 	body {
 		padding: 12px;
