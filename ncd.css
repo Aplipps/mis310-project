@@ -81,7 +81,9 @@ h2 {
     gap: 26px;
     justify-content: flex-end;
 }
-
+.work-item {
+    min-width: 0;
+}
 .tabs {
     display: flex;
     gap: 34px;
