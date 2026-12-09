@@ -95,6 +95,11 @@ h2 {
     gap: 34px;
     justify-content: flex-end;
 }
+.page {
+    background: #7b4d4d;
+    border: 2px solid #f58934;
+    padding: 40px 48px 44px;
+}
 @media (max-width: 800px) {
     body {
         padding: 12px;
