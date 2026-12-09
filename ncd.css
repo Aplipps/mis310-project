@@ -73,3 +73,14 @@ h2 {
 .right {
     text-align: right;
 }
+.crumbs {
+    display: flex;
+    gap: 26px;
+    justify-content: flex-end;
+}
+
+.tabs {
+    display: flex;
+    gap: 34px;
+    justify-content: flex-end;
+}
