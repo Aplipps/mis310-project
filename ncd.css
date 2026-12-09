@@ -22,3 +22,11 @@ h1 {
     border-bottom: 1px solid #b89a9a;
     padding-bottom: 24px;
 }
+h2 {
+    font-size: 14px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #f58934;
+    margin: 40px 0 16px;
+}
