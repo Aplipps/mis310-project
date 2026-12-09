@@ -19,4 +19,6 @@ h1 {
     line-height: 1.4;
     margin: 28px 0 30px;
     max-width: 760px;
+    border-bottom: 1px solid #b89a9a;
+    padding-bottom: 24px;
 }
