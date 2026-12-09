@@ -78,6 +78,8 @@ h2 {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
+    padding-bottom: 22px;
+    border-bottom: 2px solid #f58934;
 }
 .right {
     text-align: right;
