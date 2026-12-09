@@ -127,10 +127,22 @@ h2 {
         padding: 12px;
     }
 
+    .page {
+        padding: 24px 20px;
+    }
+
     .top {
         flex-direction: column;
         align-items: flex-start;
         gap: 20px;
+    }
+
+    .right {
+        text-align: left;
+    }
+
+    .crumbs, .tabs {
+        justify-content: flex-start;
     }
 
     .resume-grid {
