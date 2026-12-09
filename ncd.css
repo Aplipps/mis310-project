@@ -109,4 +109,16 @@ h2 {
     .resume-grid {
         grid-template-columns: 1fr;
     }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .work-item img {
+        height: 300px;
+    }
+
+    .resume-item img {
+        height: auto;
+    }
 }
