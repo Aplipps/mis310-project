@@ -5,6 +5,9 @@ body {
     color: #f4f1ea;
     font-family: Bahnschrift, "Segoe UI", Arial, sans-serif;
 }
+* {
+    box-sizing: border-box;
+}
 h1 {
     font-family: "Palatino Linotype", Palatino, serif;
     font-weight: normal;
