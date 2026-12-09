@@ -109,6 +109,10 @@ h2 {
     padding-bottom: 6px;
     border-bottom: 3px solid transparent;
 }
+.tabs a.on {
+    color: #f58934;
+    border-color: #f58934;
+}
 .page {
     background: #7b4d4d;
     border: 2px solid #f58934;
