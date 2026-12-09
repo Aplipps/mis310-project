@@ -8,6 +8,10 @@ body {
 * {
     box-sizing: border-box;
 }
+a {
+    color: inherit;
+    text-decoration: none;
+}
 h1 {
     font-family: "Palatino Linotype", Palatino, serif;
     font-weight: normal;
