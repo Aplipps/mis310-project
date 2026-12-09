@@ -68,6 +68,11 @@ h2 {
     border: 2px solid #f4f1ea;
     border-radius: 4px;
 }
+.resume-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
 .top {
     display: flex;
     justify-content: space-between;
