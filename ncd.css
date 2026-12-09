@@ -13,3 +13,10 @@ h1 {
     line-height: 1;
     padding-bottom: 22px;
 }
+.lede {
+    font-family: "Palatino Linotype", Palatino, serif;
+    font-size: 23px;
+    line-height: 1.4;
+    margin: 28px 0 30px;
+    max-width: 760px;
+}
