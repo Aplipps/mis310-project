@@ -35,14 +35,12 @@ a {
     color: #f58934;
 }
 h2 {
-    font-size: 14px;
+    color: #f4f1ea;
+    font-family: "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 108px;
     font-weight: normal;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: #f58934;
-    margin: 40px 0 16px;
-    padding-top: 18px;
-    border-top: 1px solid #b89a9a;
+    line-height: 1;
+    margin: 0;
 }
 
 .feature {
