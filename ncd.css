@@ -40,3 +40,11 @@ h2 {
 .work-grid {
     margin-bottom: 30px;
 }
+.work-item h3 {
+    font-size: 14px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #f58934;
+    margin-top: 12px;
+}
