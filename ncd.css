@@ -44,6 +44,7 @@ h2 {
 .work-grid {
     display: grid;
     grid-template-columns: 0.8fr 1.1fr 1.1fr;
+    gap: 32px;
     margin-bottom: 30px;
 }
 .work-item h3 {
