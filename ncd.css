@@ -10,4 +10,6 @@ h1 {
     font-weight: normal;
     font-size: 72px;
     margin: 0;
+    line-height: 1;
+    padding-bottom: 22px;
 }
