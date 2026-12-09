@@ -48,3 +48,9 @@ h2 {
     color: #f58934;
     margin-top: 12px;
 }
+.work-item p {
+    font-family: "Palatino Linotype", Palatino, serif;
+    font-size: 19px;
+    line-height: 1.35;
+    margin: 4px 0 0;
+}
