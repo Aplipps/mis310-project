@@ -42,6 +42,8 @@ h2 {
     border-radius: 4px;
 }
 .work-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     margin-bottom: 30px;
 }
 .work-item h3 {
