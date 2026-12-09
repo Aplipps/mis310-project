@@ -31,3 +31,8 @@ h2 {
     margin: 40px 0 16px;
     padding-top: 18px;
 }
+.work-item img {
+    width: 100%;
+    border: 2px solid #f4f1ea;
+    border-radius: 4px;
+}
