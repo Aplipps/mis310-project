@@ -11,3 +11,9 @@ const musicBody = document.querySelector(".music-body");
 musicButton.addEventListener("click", function() {
     musicBody.classList.toggle("show");
 });
+const storytellingButton = document.querySelector(".storytelling-btn");
+const storytellingBody = document.querySelector(".storytelling-body");
+
+storytellingButton.addEventListener("click", function() {
+    storytellingBody.classList.toggle("show");
+});
