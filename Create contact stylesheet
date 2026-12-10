@@ -11,6 +11,18 @@ input, textarea {
     padding: 8px;
     background: var(--cream);
 }
+fieldset {
+    max-width: 500px;
+    margin-top: 16px;
+}
+
+button {
+    display: block;
+    margin-top: 20px;
+    padding: 10px 30px;
+    background: #f58934;
+    color: #091b35;
+}
 h1 {
     font-size: 90px;
 }
