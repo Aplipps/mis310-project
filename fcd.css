@@ -46,13 +46,15 @@ body {
 .tabs a {
     color: #f4f1ea;
     text-decoration: none;
-    border: 1px solid #f58934;
-    padding: 10px 16px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding-bottom: 6px;
+    border-bottom: 3px solid transparent;
 }
 
 .tabs .on {
-    background: #091b35;
     color: #f58934;
+    border-color: #f58934;
 }
 .lede {
     font-family: "Palatino Linotype", Palatino, serif;
