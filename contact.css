@@ -9,7 +9,7 @@ label {
 }
 input, textarea {
     padding: 8px;
-    background: var(--cream);
+    background: #f4f1ea;
 }
 fieldset {
     max-width: 500px;
