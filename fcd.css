@@ -12,6 +12,13 @@ body {
     background: #7b4d4d;
     border: 2px solid #f58934;
 }
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 22px;
+    border-bottom: 2px solid #f58934;
+}
 .top h1 {
     margin: 0;
     color: #f58934;
