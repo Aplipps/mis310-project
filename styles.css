@@ -61,7 +61,10 @@ h2 {
 }
 
 .feature {
-	flex: 1;
+    flex: 1;
+    display: block;
+    color: inherit;
+    text-decoration: none;
 }
 .feature img {
     width: 100%;
