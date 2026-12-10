@@ -64,3 +64,16 @@ body {
     padding-top: 18px;
     border-top: 1px solid #b89a9a;
 }
+.cap {
+    background: #091b35;
+    border: 1px solid #f58934;
+    padding: 24px;
+}
+
+.cap h3 {
+    margin-top: 0;
+    color: #f58934;
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
