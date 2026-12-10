@@ -157,27 +157,7 @@ background-color: #488bc6;
 .meta a {
 	display: block;
 }
-.contents {
-    display: flex;
-    flex-direction: column;
-}
 
-.contents a {
-    display: flex;
-    justify-content: space-between;
-    border-top: 1px solid #b89a9a;
-    padding: 12px 0;
-    color: #f4f1ea;
-    text-decoration: none;
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.contents .num {
-    color: #f4f1ea;
-    font-weight: bold;
-}
 @media (max-width: 1000px) {
     .page {
         flex-direction: column;
@@ -237,7 +217,4 @@ background-color: #488bc6;
 		font-size: 20px;
 	}
 }
-.contents a {
-    color: #f4f1ea;
-    text-decoration: none;
-}
+
