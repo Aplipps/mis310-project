@@ -179,23 +179,23 @@ background-color: #488bc6;
     font-weight: bold;
 }
 @media (max-width: 1000px) {
-	.page {
-		flex-direction: column;
-	}
+    .page {
+        flex-direction: column;
+    }
 
-	.features {
-		gap: 20px;
-	}
+    .features {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
 
-	.photo {
-		height: 480px;
-	}
+    .photo {
+        height: 480px;
+    }
 
-	h2 {
-		font-size: 80px;
-	}
+    h2 {
+        font-size: 80px;
+    }
 }
-/* Adjustments for smaller screens */
 @media (max-width: 640px) {
 	body {
 		padding: 12px;
