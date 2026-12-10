@@ -125,7 +125,7 @@ body {
     background: var(--navy);
     border: 1px solid var(--orange);
     padding: 24px;
-    min-height: 220px;
+    min-height: 0;
 }
 .lower-grid .cap {
     background: none;
