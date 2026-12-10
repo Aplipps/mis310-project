@@ -5,3 +5,10 @@ body {
     color: #f4f1ea;
     font-family: Bahnschrift, "Segoe UI", Arial, sans-serif;
 }
+.page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #7b4d4d;
+    border: 2px solid #f58934;
+}
