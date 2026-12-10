@@ -47,3 +47,11 @@ body {
     background: #091b35;
     color: #f58934;
 }
+.lede {
+    font-family: "Palatino Linotype", Palatino, serif;
+    font-size: 21px;
+    line-height: 1.5;
+    max-width: 850px;
+    margin: 35px 0;
+    color: #f4f1ea;
+}
