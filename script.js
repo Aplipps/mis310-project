@@ -5,3 +5,9 @@ const artBody = document.querySelector(".drop-body");
 artButton.addEventListener("click", function() {
     artBody.classList.toggle("show");
 });
+const musicButton = document.querySelector(".music-btn");
+const musicBody = document.querySelector(".music-body");
+
+musicButton.addEventListener("click", function() {
+    musicBody.classList.toggle("show");
+});
