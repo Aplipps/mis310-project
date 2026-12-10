@@ -55,3 +55,12 @@ body {
     margin: 35px 0;
     color: #f4f1ea;
 }
+.sec {
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #f58934;
+    margin: 40px 0 16px;
+    padding-top: 18px;
+    border-top: 1px solid #b89a9a;
+}
