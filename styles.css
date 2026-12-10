@@ -11,12 +11,29 @@ body {
     border: 2px solid #f58934;
     padding: 36px 48px;
     display: flex;
+    flex-direction: column;
     gap: 36px;
-    align-items: flex-start;
 }
-.sidebar {
-    width: 260px;
-    min-width: 260px;
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2px solid #f58934;
+    padding-bottom: 26px;
+}
+
+.corner-links {
+    text-align: right;
+}
+
+.corner-links a {
+    display: block;
+    color: #f4f1ea;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 4px 0;
 }
 h1 {
     color: #f4f1ea;
@@ -159,11 +176,6 @@ background-color: #488bc6;
 @media (max-width: 1000px) {
 	.page {
 		flex-direction: column;
-	}
-
-	.sidebar {
-		width: 100%;
-		min-width: 0;
 	}
 
 	.features {
