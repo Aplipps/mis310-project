@@ -82,18 +82,19 @@ body {
     align-items: start;
 }
 .quote {
-    width: 32%;
+    width: 100%;
     margin: 46px 0;
     padding: 30px 0;
-    border-top: 2px solid #f58934;
-    border-bottom: 2px solid #f58934;
+    border-top: 2px solid var(--orange);
+    border-bottom: 2px solid var(--orange);
     text-align: center;
 }
 
 .quote-text {
-    font-family: "Palatino Linotype", Palatino, serif;
-    font-size: 40px;
-    line-height: 1.25;
+    font-family: var(--serif);
+    font-size: 26px;
+    line-height: 1.35;
+    max-width: 850px;
     margin: 0 auto;
 }
 
