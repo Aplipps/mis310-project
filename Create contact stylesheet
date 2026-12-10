@@ -3,6 +3,10 @@ input[type="text"], input[type="email"], textarea {
     width: 100%;
     max-width: 500px;
 }
+label {
+    display: block;
+    margin-top: 16px;
+}
 h1 {
     font-size: 90px;
 }
