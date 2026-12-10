@@ -104,3 +104,10 @@ body {
     text-transform: uppercase;
     color: #f58934;
 }
+.drop-body {
+    display: none;
+}
+
+.drop-body.show {
+    display: block;
+}
