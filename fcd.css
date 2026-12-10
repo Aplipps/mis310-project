@@ -77,3 +77,7 @@ body {
     letter-spacing: 2px;
     text-transform: uppercase;
 }
+.lower-grid {
+    margin-top: 40px;
+    align-items: start;
+}
