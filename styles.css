@@ -20,6 +20,7 @@ body {
     align-items: flex-end;
     border-bottom: 2px solid #f58934;
     padding-bottom: 26px;
+    margin-bottom: 10px;
 }
 
 .corner-links {
