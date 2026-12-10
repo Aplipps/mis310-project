@@ -70,6 +70,7 @@ h2 {
 }
 .photo {
     height: 620px;
+	width: 120%;
     padding: 18px 24px;
     border: 2px solid #f4f1ea;
     border-radius: 4px;
