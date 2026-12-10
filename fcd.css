@@ -100,7 +100,7 @@ body {
 }
 
 .quote-text {
-    font-family: var(--serif);
+    font-family: "Palatino Linotype", Palatino, serif;
     font-size: 26px;
     line-height: 1.35;
     max-width: 850px;
